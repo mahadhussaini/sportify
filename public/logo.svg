@@ -1,0 +1,36 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Trophy Base -->
+  <path d="M20 52h24v4H20z" fill="#FFD700"/>
+  <path d="M22 48h20v4H22z" fill="#FFA500"/>
+
+  <!-- Trophy Stem -->
+  <rect x="30" y="36" width="4" height="16" fill="#FFD700"/>
+
+  <!-- Trophy Cup -->
+  <ellipse cx="32" cy="32" rx="12" ry="8" fill="#FFD700"/>
+  <ellipse cx="32" cy="32" rx="10" ry="6" fill="#FFA500"/>
+  <ellipse cx="32" cy="32" rx="8" ry="4" fill="#FFD700"/>
+
+  <!-- Handles -->
+  <path d="M20 28c0-2 2-4 4-4h16c2 0 4 2 4 4" stroke="#FFD700" stroke-width="2" fill="none"/>
+  <path d="M44 28c0 2-2 4-4 4H24c-2 0-4-2-4-4" stroke="#FFD700" stroke-width="2" fill="none"/>
+
+  <!-- Football -->
+  <circle cx="16" cy="20" r="4" fill="#000"/>
+  <path d="M12 20c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4-4-1.8-4-4z" fill="#fff"/>
+  <path d="M16 16l-1.5 2.5L12 20l2.5 1.5L16 24l1.5-2.5L20 20l-2.5-1.5z" fill="#000"/>
+
+  <!-- Basketball -->
+  <circle cx="48" cy="20" r="4" fill="#FF6B35"/>
+  <path d="M44 20c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4-4-1.8-4-4z" fill="#fff"/>
+  <path d="M44.5 17.5c1.5 0 2.5 1.5 2.5 2.5s-1.5 2.5-2.5 2.5M47.5 20c0-1.5-1.5-2.5-2.5-2.5s-2.5 1.5-2.5 2.5 1.5 2.5 2.5 2.5 2.5-1.5 2.5-2.5z" stroke="#FF6B35" stroke-width="0.5" fill="none"/>
+
+  <!-- Cricket Bat -->
+  <rect x="8" y="40" width="2" height="8" fill="#8B4513"/>
+  <path d="M6 44l4-2v4l-4-2z" fill="#654321"/>
+
+  <!-- Tennis Racket -->
+  <rect x="52" y="40" width="2" height="6" fill="#000"/>
+  <ellipse cx="53" cy="46" rx="3" ry="2" fill="#000"/>
+  <path d="M50 46l6 0M53 44l0 4" stroke="#fff" stroke-width="0.5"/>
+</svg>

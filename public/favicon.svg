@@ -1,0 +1,23 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Trophy Cup -->
+  <ellipse cx="16" cy="20" rx="8" ry="5" fill="#FFD700"/>
+  <ellipse cx="16" cy="20" rx="6" ry="3" fill="#FFA500"/>
+  <ellipse cx="16" cy="20" rx="4" ry="2" fill="#FFD700"/>
+
+  <!-- Trophy Stem -->
+  <rect x="15" y="15" width="2" height="8" fill="#FFD700"/>
+
+  <!-- Trophy Base -->
+  <rect x="12" y="23" width="8" height="2" fill="#FFD700"/>
+  <rect x="13" y="22" width="6" height="1" fill="#FFA500"/>
+
+  <!-- Football -->
+  <circle cx="8" cy="10" r="2" fill="#000"/>
+  <circle cx="8" cy="10" r="1.5" fill="#fff"/>
+  <circle cx="8" cy="10" r="0.3" fill="#000"/>
+
+  <!-- Basketball -->
+  <circle cx="24" cy="10" r="2" fill="#FF6B35"/>
+  <circle cx="24" cy="10" r="1.5" fill="#fff"/>
+  <path d="M22.5 9.5c1 0 1.5 1 1.5 1.5s-1 1.5-1.5 1.5" stroke="#FF6B35" stroke-width="0.3" fill="none"/>
+</svg>
