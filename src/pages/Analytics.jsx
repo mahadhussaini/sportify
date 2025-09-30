@@ -19,7 +19,7 @@ import { useApp } from '../contexts/hooks';
 import Card from '../components/Card';
 
 const Analytics = () => {
-  const { sportsCategories } = useApp();
+  const { data } = useApp();
   const [selectedSport, setSelectedSport] = useState('football');
   const [selectedMetric, setSelectedMetric] = useState('performance');
 
@@ -86,7 +86,7 @@ const Analytics = () => {
               onChange={(e) => setSelectedSport(e.target.value)}
               className="w-full px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100"
             >
-              {sportsCategories.map((sport) => (
+              {data.sportsCategories.map((sport) => (
                 <option key={sport.id} value={sport.id}>
                   {sport.name}
                 </option>
